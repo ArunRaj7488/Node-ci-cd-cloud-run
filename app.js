@@ -5,7 +5,7 @@ dotenv.config();
 const app = express();
 
 app.get('/test', (req, res) => {
-    res.send(`Hello World ! ${process.env.ENV}`);
+    res.send(`Hello World  version 1.0.1! ${process.env.ENV}`);
 });
 
 app.listen(process.env.PORT, () => {
